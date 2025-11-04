@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PU Festival & Student Day</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header class="navbar" id="navbar">
+    <!-- Center logo -->
+    <div class="logo-container">
+      <img src="assets/pulogo.PNG" alt="Panpacific University Logo" class="nav-logo">
+      <div class="logo-text">PU Fest</div>
+    </div>
+
+
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+    </ul>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="video-wrapper">
+      <video autoplay muted loop playsinline>
+        <source src="assets/PUevent.mp4" type="video/mp4" />
+        Your browser does not support the video tag.
+      </video>
+      <div class="overlay"></div>
+      <div class="hero-text">
+        <h1>PU FESTIVAL 2025</h1>
+        <p>Celebrating Student Night and oktuberfest</p>
+      </div>
+    </div>
+  </section>
+>
+  <section id="about" class="about">
+    <div class="content">
+      <h2>About the Event</h2>
+      <p>
+        The PU Festival and Student Day is an annual celebration of talent,
+        innovation, and unity among Panpacific University students. It’s a day
+        where creativity shines, performances inspire, and students from all
+        programs come together to celebrate the of PU Fest. 
+      </p>
+      <p>
+        Throughout the day, there are various performances, exhibitions,
+        competitions, and fun activities that showcase the incredible
+        potential of our university community. This event promotes camaraderie,
+        leadership, and excellence across all departments.
+      </p>
+    </div>
+  </section>
+
+  <section id="gallery" class="gallery">
+    <h2>Festival Highlights</h2>
+    <p class="gallery-desc">
+      Here are some of the unforgettable moments captured during the event.
+      From the legend rapper Gloc9!
+    </p>
+    <div class="gallery-container">
+      <div class="gallery-item">
+        <img src="assets/121.jpg" alt="Activity 1">
+        <div class="caption">One of the Legend Rapper in the philippines </div>
+      </div>
+      <div class="gallery-item">
+        <img src="assets/122.jpg" alt="Activity 2">
+        <div class="caption">Gloc 9</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Contact Us</h2>
+    <p>
+      For more details or inquiries about the PU Festival & Student Day,
+      please visit the Student Affairs Office or email us at 
+      <strong>info@pu.edu.ph</strong>.
+    </p>
+    <p>
+      You may also follow our official university social media pages for updates
+      on future events and announcements.
+    </p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Panpacific University | PU Festival & Student Day</p>
+  </footer>
+
+  <script>
+    const navbar = document.getElementById("navbar");
+
+    window.addEventListener("scroll", () => {
+      const scrollTop = window.scrollY;
+      if (scrollTop > 50) {
+        navbar.classList.add("hidden");
+      } else {
+        navbar.classList.remove("hidden");
+      }
+    });
+  </script>
+</body>
+</html>
